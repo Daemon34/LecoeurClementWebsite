@@ -181,54 +181,84 @@ export const Experiences = [
 
 export const Skills = [
     {
-      category: "Languages",
+      category: "DevOps & Platform",
       skills: [
-        { name: "Bash", level: 80 },
-        { name: "PowerShell", level: 80 },
-        { name: "C# / .NET", level: 80 },
-        { name: "TypeScript", level: 80 },
-        { name: "Java", level: 60 },
-        { name: "C++", level: 60 },
-        { name: "MySQL", level: 100 },
-        { name: "MongoDB", level: 60 },
-        { name: "Python", level: 40 },
-        { name: "HTML", level: 80 },
-        { name: "CSS", level: 80}
+        { name: "Kubernetes", level: 5 },
+        { name: "Docker", level: 4 },
+        { name: "GitLab CI", level: 5 },
+        { name: "QuickBuild", level: 5 },
+        { name: "Ansible", level: 4 },
+        { name: "Teamcity", level: 3 }
       ]
     },
     {
-      category: "Frameworks / Softwares",
+      category: "Cloud & Infrastructure",
       skills: [
-        { name: "Grafana", level: 80},
-        { name: "Prometheus", level: 80},
-        { name: "Datadog", level: 60},
-        { name: "React", level: 80 },
-        { name: "NodeJS", level: 80 },
-        { name: "Unity", level: 60 },
-        { name: "Unreal Engine", level: 40 },
-        { name: "Windows", level: 80 },
-        { name: "Linux", level: 80 },
-        { name: "Jira", level: 80},
-        { name: "Confluence", level: 80}
+        { name: "OpenStack", level: 5},
+        { name: "AWS", level: 4},
+        { name: "Azure", level: 2},
+        { name: "Linux", level: 4 },
+        { name: "Windows", level: 5 }
       ]
     },
     {
-      category: "Cloud Platforms",
+      category: "Observability",
       skills: [
-        { name: "OpenStack", level: 80 },
-        { name: "AWS", level: 60 },
-        { name: "Azure", level: 40 },
+        { name: "Grafana", level: 5 },
+        { name: "Prometheus", level: 4 },
+        { name: "Datadog", level: 5 },
+        { name: "Alerting", level: 4 },
+        { name: "Performance Monitoring", level: 4 },
       ]
     },
     {
-      category: "DevOps",
+      category: "Reliability Engineering",
       skills: [
-        { name: "GitLab CI", level: 80 },
-        { name: "Docker", level: 80 },
-        { name: "TeamCity", level: 60 },
-        { name: "Kubernetes", level: 80 },
-        { name: "QuickBuild", level: 100 },
-        { name: "Ansible", level: 60 }
+        { name: "High Availability", level: 4 },
+        { name: "Infrastructure Resilience", level: 4 },
+        { name: "Incident Management", level: 3 },
+        { name: "Capacity Planning", level: 5 },
+        { name: "Resource Optimization", level: 5 }
       ]
+    },
+    {
+        category: "Software Engineering",
+        skills: [
+            { name: "C# / .NET", level: 5 },
+            { name: "C++", level: 4 },
+            { name: "Java", level: 3 },
+            { name: "REST APIs", level: 4 },
+            { name: "CLI Development", level: 5 }
+        ]
+    },
+    {
+        category: "Web Development",
+        skills: [
+            { name: "TypeScript", level: 5 },
+            { name: "React", level: 5 },
+            { name: "Node.js", level: 5 },
+            { name: "HTML", level: 4 },
+            { name: "CSS", level: 4 }
+        ]
+    },
+    {
+        category: "Scripting & Automation",
+        skills: [
+            { name: "PowerShell", level: 4 },
+            { name: "Bash", level: 4 },
+            { name: "Python", level: 2 },
+            { name: "Package Management", level: 3 },
+            { name: "Infrastructure as Code", level: 5 }
+        ]
+    },
+    {
+        category: "Databases & Storage",
+        skills: [
+            { name: "MySQL", level: 4 },
+            { name: "MongoDB", level: 3 },
+            { name: "Database Clustering", level: 3 },
+            { name: "Database Replication", level: 2 },
+            { name: "Persistent Storage", level: 4 }
+        ]
     }
 ];

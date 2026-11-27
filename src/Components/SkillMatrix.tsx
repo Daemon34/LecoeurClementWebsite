@@ -2,13 +2,22 @@ import { Grid, Card, CardContent, Typography, Box, Chip, Divider } from '@mui/ma
 import { Skills } from '../Database';
 
 const SkillMatrix = () => {
-  const getLevelDetails = (value: number) => {
-    if (value >= 80) return { label: 'Expert', color: '#1b5e20' };       
-    if (value >= 60) return { label: 'Advanced', color: '#4caf50' };     
-    if (value >= 40) return { label: 'Intermediate', color: '#fbc02d' }; 
-    if (value >= 20) return { label: 'Beginner', color: '#ef6c00' };         
-    return { label: 'Base Only', color: '#d32f2f' };                      
-  };
+    const getLevelDetails = (value: number) => {
+        switch (value) {
+            case 5:
+                return { label: 'Core Expertise', color: '#1B5E20' };
+            case 4:
+                return { label: 'Advanced', color: '#43A047' };
+            case 3:
+                return { label: 'Proficient', color: '#1976D2' };
+            case 2:
+                return { label: 'Intermediate', color: '#D97706' };
+            case 1:
+                return { label: 'Awareness', color: '#78909C' };
+            default:
+                return { label: '???', color: '#FFFFFF' };
+        }
+    };
 
   return (
     <Box sx={{ flexGrow: 1, p: 4 }}>
@@ -32,10 +41,10 @@ const SkillMatrix = () => {
                       </Typography>
                       <Chip 
                         label={`${getLevelDetails(skill.level).label}`} 
-                        size="small"
+                        size="medium"
                         sx={{ 
                           backgroundColor: getLevelDetails(skill.level).color, 
-                          color: skill.level >= 40 ? '#fff' : '#000', // Better contrast for yellow
+                          color: '#fff',
                           fontWeight: 'bold',
                           width: '50%'
                         }} 
