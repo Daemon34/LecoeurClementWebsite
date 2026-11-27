@@ -164,7 +164,15 @@ export const Experiences = [
     {
         title: "Release & Build Specialist",
         sub: "Ubisoft Ivory Tower, France",
-        date: "2023 - Present",
+        date: "2023 - 2026",
+        typeIcon: <WorkIcon />,
+        icon: UbisoftIVTLogo,
+        color: "#5a463d"
+    },
+    {
+        title: "Senior Release & Build Specialist",
+        sub: "Ubisoft Ivory Tower, France",
+        date: "2026 - Present",
         typeIcon: <WorkIcon />,
         icon: UbisoftIVTLogo,
         color: "#5a463d"
@@ -220,6 +228,7 @@ export const Skills = [
         { name: "TeamCity", level: 60 },
         { name: "Kubernetes", level: 80 },
         { name: "QuickBuild", level: 100 },
+        { name: "Ansible", level: 60 }
       ]
     }
 ];
